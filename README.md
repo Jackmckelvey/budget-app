@@ -4,7 +4,7 @@ A personal budgeting web application built to help track income, expenses, savin
 
 ## Project Goal
 
-The goal of this project is to build a full-stack budgeting application while improving my skills in React, TypeScript, backend development, databases, authentication, and deployment.
+The goal of this project is to build a full-stack budgeting application while improving my skills in React, TypeScript, backend development, databases, authentication.
 
 ## Current Status
 
@@ -27,7 +27,6 @@ Current progress:
 - Save data locally at first
 - Later connect to a backend API and database
 - Add user authentication
-- Deploy the full application
 
 ## Tech Stack
 
@@ -44,7 +43,6 @@ Current progress:
 - PostgreSQL or SQL Server
 - Entity Framework Core
 - Authentication
-- Cloud deployment
 
 ## Learning Goals
 - Building reusable React components
