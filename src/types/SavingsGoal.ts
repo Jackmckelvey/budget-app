@@ -1,6 +1,7 @@
-export type SavingsGoal ={
-    id: number;
-    name: string;
-    total: number;
-    
-}
+export type SavingsGoal = {
+  id: number;
+  name: string;
+  targetAmount: number;
+  currentAmount: number;
+  deadline: string;
+};
